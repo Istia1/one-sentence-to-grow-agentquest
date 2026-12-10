@@ -1,0 +1,10 @@
+kit-extract/
+work/
+NOTES.md
+transcripts.tar.gz
+transcripts/
+__pycache__/
+*.pyc
+.env
+*keypair*.json
+wallet.json
